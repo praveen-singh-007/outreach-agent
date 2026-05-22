@@ -37,7 +37,6 @@ export default function DashboardPage() {
             title="Active Campaigns"
             value={activeCampaigns}
             icon={<Mail size={20} />}
-            accent
           />
           <StatsCard
             title="Emails Today"
